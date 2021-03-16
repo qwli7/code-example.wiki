@@ -56,7 +56,7 @@ connection.connect((error)=> {
 
         console.log(result);
         //执行查询
-        connection.query('select * from blog_tag', (error, result) => {
+        connection.query('select * from test', (error, result) => {
             if(error) {
                 console.log('query error', error);
                 throw error;
